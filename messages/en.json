@@ -1,0 +1,196 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "book": "Book",
+    "bookNow": "Book Now",
+    "viewProfile": "View Profile",
+    "contact": "Contact",
+    "about": "About",
+    "home": "Home",
+    "doctors": "Doctors",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "navigation": {
+    "home": "Home",
+    "doctors": "Doctors",
+    "bookAppointment": "Book Appointment",
+    "dashboard": "Dashboard",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Find Your Perfect Doctor",
+      "subtitle": "Book appointments with top-rated doctors in your area",
+      "searchPlaceholder": "Search by doctor name, specialty, or condition...",
+      "cta": "Get Started"
+    },
+    "featuredDoctors": {
+      "title": "Featured Doctors",
+      "viewAll": "View All Doctors"
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "testimonial1": {
+        "text": "Easy to use and found the perfect specialist for my needs.",
+        "author": "Sarah Johnson"
+      },
+      "testimonial2": {
+        "text": "Best medical booking platform I've ever used. Highly recommended!",
+        "author": "Michael Chen"
+      },
+      "testimonial3": {
+        "text": "Saved me so much time finding the right doctor.",
+        "author": "Emily Davis"
+      }
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "step1": {
+        "title": "Search",
+        "description": "Find doctors by specialty, location, or availability"
+      },
+      "step2": {
+        "title": "Compare",
+        "description": "Read reviews and compare qualifications"
+      },
+      "step3": {
+        "title": "Book",
+        "description": "Schedule your appointment instantly"
+      }
+    }
+  },
+  "doctors": {
+    "title": "Find a Doctor",
+    "searchPlaceholder": "Search doctors...",
+    "filterBy": "Filter by",
+    "specialty": "Specialty",
+    "location": "Location",
+    "availability": "Availability",
+    "rating": "Rating",
+    "allSpecialties": "All Specialties",
+    "allLocations": "All Locations",
+    "availableToday": "Available Today",
+    "availableThisWeek": "Available This Week",
+    "noDoctorsFound": "No doctors found matching your criteria",
+    "experience": "Experience",
+    "years": "years",
+    "reviews": "reviews",
+    "seeProfile": "See Profile"
+  },
+  "doctorProfile": {
+    "about": "About",
+    "specialties": "Specialties",
+    "education": "Education",
+    "experience": "Experience",
+    "languages": "Languages",
+    "availability": "Availability",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "bookAppointment": "Book Appointment",
+    "reviews": "Patient Reviews",
+    "noReviews": "No reviews yet",
+    "writeReview": "Write a Review",
+    "aboutDoctor": "About the Doctor",
+    "clinicInfo": "Clinic Information",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "booking": {
+    "title": "Book Appointment",
+    "selectDoctor": "Select Doctor",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "patientInfo": "Patient Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "reason": "Reason for Visit",
+    "reasonPlaceholder": "Please describe your symptoms or reason for visit...",
+    "confirmBooking": "Confirm Booking",
+    "bookingSuccess": "Appointment booked successfully!",
+    "bookingError": "Failed to book appointment. Please try again.",
+    "appointmentDetails": "Appointment Details",
+    "doctor": "Doctor",
+    "date": "Date",
+    "time": "Time",
+    "patient": "Patient",
+    "contact": "Contact"
+  },
+  "dashboard": {
+    "title": "My Dashboard",
+    "welcome": "Welcome back!",
+    "upcomingAppointments": "Upcoming Appointments",
+    "pastAppointments": "Past Appointments",
+    "profile": "My Profile",
+    "settings": "Settings",
+    "noUpcomingAppointments": "No upcoming appointments",
+    "noPastAppointments": "No past appointments",
+    "appointmentDetails": "Appointment Details",
+    "cancelAppointment": "Cancel Appointment",
+    "reschedule": "Reschedule"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "forgotPassword": "Forgot Password?",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "loginSuccess": "Login successful!",
+    "registerSuccess": "Registration successful!",
+    "loginError": "Login failed. Please check your credentials.",
+    "registerError": "Registration failed. Please try again."
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We are dedicated to making healthcare accessible and convenient for everyone.",
+    "mission": "Our Mission",
+    "missionText": "To connect patients with the best healthcare providers through innovative technology.",
+    "vision": "Our Vision",
+    "visionText": "A world where quality healthcare is just a click away for everyone.",
+    "team": "Our Team",
+    "teamDescription": "A dedicated team of healthcare professionals and technology experts."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "We'd love to hear from you. Get in touch with us.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "contactInfo": "Contact Information",
+    "address": "Address",
+    "phone": "Phone",
+    "emailLabel": "Email",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again."
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "phone": "Please enter a valid phone number",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be no more than {{max}} characters"
+  }
+}

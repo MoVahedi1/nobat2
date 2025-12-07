@@ -1,0 +1,196 @@
+{
+  "common": {
+    "loading": "در حال بارگذاری...",
+    "error": "خطا",
+    "success": "موفقیت",
+    "cancel": "انصراف",
+    "save": "ذخیره",
+    "edit": "ویرایش",
+    "delete": "حذف",
+    "search": "جستجو",
+    "filter": "فیلتر",
+    "book": "نوبت",
+    "bookNow": "نوبت بگیرید",
+    "viewProfile": "مشاهده پروفایل",
+    "contact": "تماس",
+    "about": "درباره ما",
+    "home": "صفحه اصلی",
+    "doctors": "پزشکان",
+    "dashboard": "داشبورد",
+    "login": "ورود",
+    "register": "ثبت نام",
+    "logout": "خروج",
+    "language": "زبان"
+  },
+  "navigation": {
+    "home": "صفحه اصلی",
+    "doctors": "پزشکان",
+    "bookAppointment": "نوبت دهی",
+    "dashboard": "داشبورد",
+    "about": "درباره ما",
+    "contact": "تماس با ما"
+  },
+  "home": {
+    "hero": {
+      "title": "پزشک ایده آل خود را پیدا کنید",
+      "subtitle": "با پزشکان برتر در منطقه خود نوبت بگیرید",
+      "searchPlaceholder": "جستجو بر اساس نام پزشک، تخصص، یا بیماری...",
+      "cta": "شروع کنید"
+    },
+    "featuredDoctors": {
+      "title": "پزشکان منتخب",
+      "viewAll": "مشاهده همه پزشکان"
+    },
+    "testimonials": {
+      "title": "بیماران ما چه می گویند",
+      "testimonial1": {
+        "text": "استفاده آسان و متخصص مناسب برای نیازهایم پیدا کردم.",
+        "author": "سارا محمدی"
+      },
+      "testimonial2": {
+        "text": "بهترین پلتفرم نوبت دهی پزشکی که استفاده کردم. بسیار توصیه می شود!",
+        "author": "محمد رضایی"
+      },
+      "testimonial3": {
+        "text": "زمان زیادی برای پیدا کردن پزشک مناسب برایم صرفه جویی کرد.",
+        "author": "فاطمه احمدی"
+      }
+    },
+    "howItWorks": {
+      "title": "چگونه کار می کند",
+      "step1": {
+        "title": "جستجو",
+        "description": "پزشکان را بر اساس تخصص، مکان یا در دسترس بودن پیدا کنید"
+      },
+      "step2": {
+        "title": "مقایسه",
+        "description": "نظرات را بخوانید و صلاحیت ها را مقایسه کنید"
+      },
+      "step3": {
+        "title": "نوبت",
+        "description": "نوبت خود را فورا رزرو کنید"
+      }
+    }
+  },
+  "doctors": {
+    "title": "پزشک پیدا کنید",
+    "searchPlaceholder": "جستجو پزشکان...",
+    "filterBy": "فیلتر بر اساس",
+    "specialty": "تخصص",
+    "location": "مکان",
+    "availability": "در دسترس بودن",
+    "rating": "امتیاز",
+    "allSpecialties": "همه تخصص ها",
+    "allLocations": "همه مکان ها",
+    "availableToday": "امروز در دسترس",
+    "availableThisWeek": "این هفته در دسترس",
+    "noDoctorsFound": "پزشکی مطابق با معیارهای شما یافت نشد",
+    "experience": "سابقه کار",
+    "years": "سال",
+    "reviews": "نظرات",
+    "seeProfile": "مشاهده پروفایل"
+  },
+  "doctorProfile": {
+    "about": "درباره",
+    "specialties": "تخصص ها",
+    "education": "تحصیلات",
+    "experience": "سابقه کار",
+    "languages": "زبان ها",
+    "availability": "در دسترس بودن",
+    "selectDate": "تاریخ انتخاب کنید",
+    "selectTime": "زمان انتخاب کنید",
+    "bookAppointment": "نوبت بگیرید",
+    "reviews": "نظرات بیماران",
+    "noReviews": "هنوز نظری وجود ندارد",
+    "writeReview": "نظر بنویسید",
+    "aboutDoctor": "درباره پزشک",
+    "clinicInfo": "اطلاعات کلینیک",
+    "address": "آدرس",
+    "phone": "تلفن",
+    "email": "ایمیل"
+  },
+  "booking": {
+    "title": "نوبت دهی",
+    "selectDoctor": "پزشک انتخاب کنید",
+    "selectDate": "تاریخ انتخاب کنید",
+    "selectTime": "زمان انتخاب کنید",
+    "patientInfo": "اطلاعات بیمار",
+    "firstName": "نام",
+    "lastName": "نام خانوادگی",
+    "email": "ایمیل",
+    "phone": "تلفن",
+    "reason": "دلیل مراجعه",
+    "reasonPlaceholder": "لطفا علائم یا دلیل مراجعه خود را توضیح دهید...",
+    "confirmBooking": "تایید نوبت",
+    "bookingSuccess": "نوبت با موفقیت رزرو شد!",
+    "bookingError": "رزرو نوبت ناموفق بود. لطفا دوباره تلاش کنید.",
+    "appointmentDetails": "جزئیات نوبت",
+    "doctor": "پزشک",
+    "date": "تاریخ",
+    "time": "زمان",
+    "patient": "بیمار",
+    "contact": "تماس"
+  },
+  "dashboard": {
+    "title": "داشبورد من",
+    "welcome": "خوش آمدید!",
+    "upcomingAppointments": "نوبت های آینده",
+    "pastAppointments": "نوبت های گذشته",
+    "profile": "پروفایل من",
+    "settings": "تنظیمات",
+    "noUpcomingAppointments": "نوبت آینده ای وجود ندارد",
+    "noPastAppointments": "نوبت گذشته ای وجود ندارد",
+    "appointmentDetails": "جزئیات نوبت",
+    "cancelAppointment": "لغو نوبت",
+    "reschedule": "تغییر زمان"
+  },
+  "auth": {
+    "login": "ورود",
+    "register": "ثبت نام",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "confirmPassword": "تایید رمز عبور",
+    "firstName": "نام",
+    "lastName": "نام خانوادگی",
+    "phone": "تلفن",
+    "forgotPassword": "رمز عبور را فراموش کردید؟",
+    "alreadyHaveAccount": "قبلا حساب کاربری دارید؟",
+    "dontHaveAccount": "حساب کاربری ندارید؟",
+    "loginSuccess": "ورود موفقیت آمیز بود!",
+    "registerSuccess": "ثبت نام موفقیت آمیز بود!",
+    "loginError": "ورود ناموفق بود. لطفا اطلاعات خود را بررسی کنید.",
+    "registerError": "ثبت نام ناموفق بود. لطفا دوباره تلاش کنید."
+  },
+  "about": {
+    "title": "درباره ما",
+    "description": "ما متعهد به دسترس پذیر و راحت کردن مراقبت های بهداشتی برای همه هستیم.",
+    "mission": "ماموریت ما",
+    "missionText": "اتصال بیماران به بهترین ارائه دهندگان مراقبت های بهداشتی از طریق فناوری نوآورانه.",
+    "vision": "چشم انداز ما",
+    "visionText": "جهانی که در آن مراقبت های بهداشتی با کیفیت فقط با یک کلیک برای همه در دسترس است.",
+    "team": "تیم ما",
+    "teamDescription": "تیمی متخصص از متخصصان مراقبت های بهداشتی و متخصصان فناوری."
+  },
+  "contact": {
+    "title": "تماس با ما",
+    "description": "ما دوست داریم از شما بشنویم. با ما تماس بگیرید.",
+    "name": "نام",
+    "email": "ایمیل",
+    "subject": "موضوع",
+    "message": "پیام",
+    "send": "ارسال پیام",
+    "contactInfo": "اطلاعات تماس",
+    "address": "آدرس",
+    "phone": "تلفن",
+    "emailLabel": "ایمیل",
+    "success": "پیام با موفقیت ارسال شد!",
+    "error": "ارسال پیام ناموفق بود. لطفا دوباره تلاش کنید."
+  },
+  "validation": {
+    "required": "این فیلد الزامی است",
+    "email": "لطفا یک آدرس ایمیل معتبر وارد کنید",
+    "phone": "لطفا یک شماره تلفن معتبر وارد کنید",
+    "minLength": "حداقل باید {{min}} کاراکتر باشد",
+    "maxLength": "نباید بیشتر از {{max}} کاراکتر باشد"
+  }
+}

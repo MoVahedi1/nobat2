@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدی‌بوک - نسخه استاتیک فارسی</title>
+    <style>
+        /* Import base styles */
+        @import url('medibook-static.css');
+        
+        /* RTL specific styles */
+        .nav-links {
+            justify-content: center;
+        }
+        
+        .feature-grid {
+            direction: rtl;
+        }
+        
+        .stats-grid {
+            direction: rtl;
+        }
+        
+        .search-input {
+            text-align: right;
+        }
+        
+        .language-toggle {
+            left: 20px;
+            right: auto;
+        }
+        
+        /* RTL adjustments */
+        @media (max-width: 768px) {
+            .nav-links {
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Language Toggle -->
+        <button class="language-toggle" onclick="toggleLanguage()">🌐 EN/فا</button>
+        
+        <!-- Header -->
+        <header class="header">
+            <h1>مدی‌بوک</h1>
+            <p>پلتفرم نوبت‌دهی پزشکان معتبر شما</p>
+        </header>
+        
+        <!-- Navigation -->
+        <nav class="nav">
+            <div class="nav-links">
+                <a href="#home">صفحه اصلی</a>
+                <a href="#doctors">پزشکان</a>
+                <a href="#booking">نوبت دهی</a>
+                <a href="#dashboard">داشبورد</a>
+                <a href="#about">درباره ما</a>
+                <a href="#contact">تماس با ما</a>
+            </div>
+        </nav>
+        
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h2>پزشک ایده آل خود را پیدا کنید</h2>
+            <p>با پزشکان برتر در منطقه خود نوبت بگیرید</p>
+            
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="جستجو بر اساس نام پزشک، تخصص، یا بیماری..." />
+                <button class="btn">شروع کنید</button>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section class="features">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 class="feature-title">جستجوی هوشمند</h3>
+                    <p>پزشکان را بر اساس تخصص، مکان یا در دسترس بودن پیدا کنید</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3 class="feature-title">امتیاز بالا</h3>
+                    <p>دسترسی به پزشکان تأیید شده و بسیار رتبه‌بندی شده</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3 class="feature-title">نوبت آسان</h3>
+                    <p>با چند کلیک نوبت خود را رزرو کنید</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">امن و خصوصی</h3>
+                    <p>اطلاعات پزشکی شما همیشه محافظت می‌شود</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>۱۰,۰۰۰+</h3>
+                    <p>پزشکان تأیید شده</p>
+                </div>
+                <div class="stat-item">
+                    <h3>۱M+</h3>
+                    <p>بیماران راضی</p>
+                </div>
+                <div class="stat-item">
+                    <h3>۵۰+</h3>
+                    <p>تخصص‌ها</p>
+                </div>
+                <div class="stat-item">
+                    <h3>۹۸٪</h3>
+                    <p>نرخ رضایت</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; ۲۰۲۴ مدی‌بوک. تمام حقوق محفوظ است.</p>
+            <p>تماس: mohammadvahediwork@gmail.com | +۹۸۹۳۹۲۰۸۳۷۲۱</p>
+        </footer>
+    </div>
+    
+    <script>
+        function toggleLanguage() {
+            const currentLang = document.documentElement.lang;
+            const newLang = currentLang === 'en' ? 'en' : 'fa';
+            
+            if (newLang === 'en') {
+                window.location.href = 'medibook-static.html';
+            } else {
+                // Already on Persian page
+                console.log('Already on Persian page');
+            }
+        }
+    </script>
+</body>
+</html>
